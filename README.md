@@ -1,2 +1,2 @@
 # Get-DotNEt
-ASP .Net Core Mvc application using SQL Server 
+ASP .Net Core Mvc CRUD Application 
